@@ -1,0 +1,4 @@
+Hello, cousins!
+Chan iko Kenya
+Python makes file handling easy.
+We are learning how to process text files.
